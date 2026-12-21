@@ -234,6 +234,6 @@ This project is proprietary to HealthTick.
 
 ---
 
-## Github - https://github.com/abhishekgurjarin
+## Github - https://github.com/abhishekboadgurjar
 
 **Built with ❤️ for HealthTick coaches**
